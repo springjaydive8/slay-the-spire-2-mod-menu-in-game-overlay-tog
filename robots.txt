@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://springjaydive8.github.io/slay-the-spire-2-mod-menu-in-game-overlay-tog/sitemap.xml
